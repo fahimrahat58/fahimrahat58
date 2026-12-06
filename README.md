@@ -131,6 +131,14 @@
       height="40"
     />
   </a>
+ <a href="https://www.sslcommerz.com/" target="_blank" rel="noreferrer">
+  <img
+    src="https://cdn.simpleicons.org/sslcommerz"
+    alt="SSLCommerz"
+    width="40"
+    height="40"
+  />
+</a>
  </p>
 
 <h3 align="left">Tools & Platforms:</h3>
