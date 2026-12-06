@@ -133,13 +133,12 @@
   </a>
 <a href="https://www.sslcommerz.com/" target="_blank" rel="noreferrer">
   <img
-    src="https://www.sslcommerz.com/wp-content/uploads/2021/11/sslcommerz-logo.png"
+    src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Sslcommerz_logo.svg"
     alt="SSLCommerz"
-    width="40"
+    width="100"
     height="40"
   />
 </a>
-
  </p>
 
 <h3 align="left">Tools & Platforms:</h3>
