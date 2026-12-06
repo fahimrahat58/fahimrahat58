@@ -131,14 +131,13 @@
       height="40"
     />
   </a>
- <a href="https://www.sslcommerz.com/" target="_blank" rel="noreferrer">
+<p align="center">
   <img
-    src="https://cdn.simpleicons.org/sslcommerz"
-    alt="SSLCommerz"
-    width="40"
-    height="40"
+    src="https://raw.githubusercontent.com/fahimrahat58/fahimrahat58/main/Gemini_Generated_Image_f1v5sef1v5sef1v5.jpg"
+    alt="Fahim Muntasir Rahat - Web Developer"
+    width="100%"
   />
-</a>
+</p>
  </p>
 
 <h3 align="left">Tools & Platforms:</h3>
