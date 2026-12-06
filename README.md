@@ -131,13 +131,15 @@
       height="40"
     />
   </a>
-<p align="center">
+<a href="https://www.sslcommerz.com/" target="_blank" rel="noreferrer">
   <img
-    src="https://raw.githubusercontent.com/fahimrahat58/fahimrahat58/main/Gemini_Generated_Image_f1v5sef1v5sef1v5.jpg"
-    alt="Fahim Muntasir Rahat - Web Developer"
-    width="100%"
+    src="https://www.sslcommerz.com/wp-content/uploads/2021/11/sslcommerz-logo.png"
+    alt="SSLCommerz"
+    width="40"
+    height="40"
   />
-</p>
+</a>
+
  </p>
 
 <h3 align="left">Tools & Platforms:</h3>
