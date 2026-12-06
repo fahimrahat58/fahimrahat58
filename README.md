@@ -1,6 +1,6 @@
  <p align="center">
   <img
-    src="https://github.com/fahimrahat58/fahimrahat58/blob/main/Futuristic Full-Stack Developer Portfolio Banner.png"
+    src="https://github.com/fahimrahat58/fahimrahat58/blob/main/Futuristic Full-Stack Developer Banner.png"
     alt="Fahim Muntasir Rahat - Web Developer"
     width="100%"
   />
